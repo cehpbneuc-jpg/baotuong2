@@ -1,0 +1,56 @@
+.header {
+	margin: 50px;
+	padding-left: 700px;
+	h3{
+		padding-left: 650px;
+	}
+	font-family: Arial;
+	color: #b71c5c;
+	background-color: #ffd6e8;
+	border: 1px solid #ddd; 
+	border-radius: 18px;
+	box-shadow: 0 8px 20px rgba(255, 105, 180, 0.35);
+}
+.gioithieu1 {
+	h2{
+		padding-left: 750px;
+		font-family: serif;
+	}
+	border: padding-left 150px; border: solid;
+
+
+}
+.gioithieu2{
+	border: solid;
+}
+.noidung img {
+	width: 300px;
+	height: 200px;
+	margin: 10px;
+	border-radius: 10px;
+	box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+	transition: transform 0.3s ease;
+	display: inline-block;
+    }
+.binhluan {
+	h2 {
+		padding-left: 750px;
+	}
+	width: 100%;
+	padding: 10px 12px;
+	border: 1.5px solid #ffb6c1;
+	outline: none;
+	font-size: 16px;
+	background-color: #90caf9;
+}
+.tennhom {
+	border: solid black;
+}
+body {
+    background:  linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)),
+    url("nen.jpg");
+    background-size: cover;       
+    background-repeat: no-repeat; 
+    background-position: center;   
+    background-attachment: fixed;  
+}
